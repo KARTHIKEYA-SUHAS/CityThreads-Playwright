@@ -11,6 +11,8 @@ blob-report/
 .env.*
 !.env.example
 
+playwright/.auth/
+
 # Logs
 logs/
 *.log
@@ -20,4 +22,6 @@ logs/
 Thumbs.db
 
 # IDE
-.vscode/
+.vscode
+
+CityThreads Playwright.code-workspace

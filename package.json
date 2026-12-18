@@ -3,7 +3,18 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:login": "playwright test tests/auth/login.setup.spec.ts --headed --project=chromium",
+
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://server.crita.in/city-threads/test/",
+
+    "test:auth": "playwright test tests/functional/auth.spec.ts --headed",
+    "test:auth:chrome": "playwright test tests/functional/auth.spec.ts --headed --project=chromium",
+    "test:forgot": "playwright test tests/functional/forgot-password.spec.ts --headed",
+
+    "test:landing": "playwright test tests/functional/inventory/landing.spec.ts --headed"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -11,5 +22,8 @@
   "devDependencies": {
     "@playwright/test": "^1.66.0",
     "@types/node": "^26.6.12"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
   }
 }

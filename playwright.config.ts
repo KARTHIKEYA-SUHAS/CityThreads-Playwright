@@ -6,12 +6,12 @@ export default defineConfig({
   testDir: "./tests",
 
   // Run independent tests in parallel
-  fullyParallel: true,
+  fullyParallel: false,
 
   // CI-specific settings
   forbidOnly: !!env.CI,
   retries: env.CI ? 1 : 0,
-  workers: env.CI ? 2 : undefined,
+  workers: 1,
 
   // Test reporting
   reporter: [
@@ -33,6 +33,11 @@ export default defineConfig({
 
   // Browser and failure settings
   use: {
+    baseURL: "https://server.crita.in/city-threads/test/",
+    headless: false,
+    launchOptions: {
+      slowMo: 1000,
+    },
     trace: "retain-on-failure",
     screenshot: "only-on-failure",
     video: "retain-on-failure",
