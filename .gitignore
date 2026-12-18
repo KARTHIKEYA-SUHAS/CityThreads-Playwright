@@ -24,4 +24,8 @@ Thumbs.db
 # IDE
 .vscode
 
+#Allure
+allure-results/
+allure-report/
+
 CityThreads Playwright.code-workspace

@@ -23,6 +23,7 @@ export default defineConfig({
         open: "never",
       },
     ],
+    ["allure-playwright"],
   ],
 
   // Test execution settings
